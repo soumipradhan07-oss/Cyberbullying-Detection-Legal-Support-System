@@ -1,0 +1,11 @@
+flask
+emoji
+torch
+transformers
+datasets
+evaluate
+scikit-learn
+pandas
+openai>=1.0.0
+python-dotenv>=1.0.0
+google-generativeai

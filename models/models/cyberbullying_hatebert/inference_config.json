@@ -1,0 +1,22 @@
+{
+  "model_name": "GroNLP/hateBERT",
+  "label_columns": [
+    "toxic",
+    "severe_toxic",
+    "obscene",
+    "threat",
+    "insult",
+    "identity_hate"
+  ],
+  "num_labels": 6,
+  "max_length": 64,
+  "default_threshold": 0.5,
+  "optimized_thresholds": {
+    "toxic": 0.8,
+    "severe_toxic": 0.6,
+    "obscene": 0.8,
+    "threat": 0.4,
+    "insult": 0.8,
+    "identity_hate": 0.2
+  }
+}
